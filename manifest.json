@@ -1,0 +1,13 @@
+
+{
+  "id": "/fashion-stitches-boutique/",
+  "name": "Fashion Stitches Boutique",
+  "short_name": "Fashion Stitches",
+  "description": "Fashion Stitches Boutique - Your Style, Our Passion",
+  "start_url": "/fashion-stitches-boutique/",
+  "scope": "/fashion-stitches-boutique/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8f5",
+  "theme_color": "#542b3b"
+}
